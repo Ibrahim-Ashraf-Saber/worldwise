@@ -1,0 +1,76 @@
+{
+  "cities": [
+    {
+      "id": "2d95",
+      "cityName": "Bilbao",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-24T16:14:50.106Z",
+      "notes": "",
+      "position": {
+        "lat": "43.229195113965005",
+        "lng": "-2.9223632812500004"
+      }
+    },
+    {
+      "id": "fe45",
+      "cityName": "Alexandria",
+      "country": "Egypt",
+      "emoji": "🇪🇬",
+      "date": "2025-08-24T16:16:23.048Z",
+      "notes": "",
+      "position": {
+        "lat": "31.107036956407075",
+        "lng": "29.773635864257816"
+      }
+    },
+    {
+      "id": "a251",
+      "cityName": "Cairo",
+      "country": "Egypt",
+      "emoji": "🇪🇬",
+      "date": "2025-08-24T16:19:44.662Z",
+      "notes": "test",
+      "position": {
+        "lat": "30.06909396443887",
+        "lng": "31.267089843750004"
+      }
+    },
+    {
+      "id": "e2c8",
+      "cityName": "La Haba",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-24T16:20:00.362Z",
+      "notes": "",
+      "position": {
+        "lat": "38.85682013474361",
+        "lng": "-5.822753906250001"
+      }
+    },
+    {
+      "id": "ca92",
+      "cityName": "Meknassa Acharqia",
+      "country": "Morocco",
+      "emoji": "🇲🇦",
+      "date": "2025-08-24T16:20:06.920Z",
+      "notes": "",
+      "position": {
+        "lat": "34.30714385628804",
+        "lng": "-3.9111328125000004"
+      }
+    },
+    {
+      "id": "d83e",
+      "cityName": "Siyancuma",
+      "country": "South Africa",
+      "emoji": "🇿🇦",
+      "date": "2025-08-24T16:20:17.208Z",
+      "notes": "",
+      "position": {
+        "lat": "-28.998531814051795",
+        "lng": "24.169921875"
+      }
+    }
+  ]
+}
